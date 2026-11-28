@@ -63,14 +63,14 @@ jobs:
         if: failure()
         run: docker compose logs store
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: ${{ !cancelled() }}
         with:
           name: playwright-report-${{ matrix.project }}
           path: playwright-report/
           retention-days: 14
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: traces-${{ matrix.project }}
@@ -92,7 +92,7 @@ jobs:
           docker compose up -d --wait store
           docker compose run --rm scraper --query headphones --pages 2
           docker compose run --rm scraper --category laptops --sort price_desc
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: scraped-products
           path: output/
