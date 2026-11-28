@@ -1,0 +1,36 @@
+{
+  "name": "ecom-product-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript UI automation that extracts e-commerce product listings and details, containerised with Docker and run in GitHub Actions",
+  "type": "module",
+  "scripts": {
+    "store": "node mock-store/server.mjs",
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:docker": "docker compose up --build --abort-on-container-exit --exit-code-from tests",
+    "scrape": "tsx scripts/scrape.ts",
+    "report": "playwright show-report",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "1.65.1",
+    "@types/node": "^22.20.7",
+    "eslint": "^10.16.0",
+    "eslint-plugin-playwright": "^2.12.2",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

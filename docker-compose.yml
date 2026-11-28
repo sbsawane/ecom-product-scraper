@@ -1,0 +1,46 @@
+name: ecom-product-scraper
+
+services:
+  store:
+    build: ./mock-store
+    image: ${STORE_IMAGE:-ecom-product-scraper/store:local}
+    environment:
+      LATENCY_MS: ${LATENCY_MS:-0}
+    ports:
+      - '3000:3000'
+    healthcheck:
+      test: ['CMD', 'wget', '-qO-', 'http://127.0.0.1:3000/health']
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  tests:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.tests
+    image: ${TESTS_IMAGE:-ecom-product-scraper/tests:local}
+    depends_on:
+      store:
+        condition: service_healthy
+    environment:
+      BASE_URL: http://store:3000
+      CI: 'true'
+    # Chromium needs more shared memory than Docker's 64 MB default.
+    ipc: host
+    volumes:
+      - ./playwright-report:/e2e/playwright-report
+      - ./test-results:/e2e/test-results
+
+  # On-demand scraper: docker compose run --rm scraper --query headphones --pages 2
+  scraper:
+    profiles: ['scrape']
+    image: ${TESTS_IMAGE:-ecom-product-scraper/tests:local}
+    depends_on:
+      store:
+        condition: service_healthy
+    environment:
+      BASE_URL: http://store:3000
+    ipc: host
+    entrypoint: ['npx', 'tsx', 'scripts/scrape.ts']
+    volumes:
+      - ./output:/e2e/output

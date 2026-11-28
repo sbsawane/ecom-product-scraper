@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "1001",
+    "title": "Lumora Neo1 Wireless Over-Ear Headphones",
+    "brand": "Lumora",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 13299,
+    "mrp": 19799,
+    "rating": 3.9,
+    "ratingsCount": 36118,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Headphone by Lumora",
+      "17 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.3",
+      "Battery Life": "23 hours",
+      "Noise Cancellation": "Active (ANC)",
+      "Weight": "211 g"
+    }
+  },
+  {
+    "id": "1002",
+    "title": "Nimbus Pro5 True Wireless Earbuds",
+    "brand": "Nimbus",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 9399,
+    "mrp": 22399,
+    "rating": 4.9,
+    "ratingsCount": 8120,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Headphone by Nimbus",
+      "6 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.3",
+      "Battery Life": "54 hours",
+      "Noise Cancellation": "Passive",
+      "Weight": "166 g"
+    }
+  },
+  {
+    "id": "1003",
+    "title": "Sonora Neo8 Neckband Earphones",
+    "brand": "Sonora",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 3699,
+    "mrp": 5899,
+    "rating": 3.8,
+    "ratingsCount": 6987,
+    "inStock": false,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Headphone by Sonora",
+      "16 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.3",
+      "Battery Life": "44 hours",
+      "Noise Cancellation": "Active (ANC)",
+      "Weight": "180 g"
+    }
+  },
+  {
+    "id": "1004",
+    "title": "Lumora Neo7 Neckband Earphones",
+    "brand": "Lumora",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 5999,
+    "mrp": 14999,
+    "rating": 4.4,
+    "ratingsCount": 35049,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Headphone by Lumora",
+      "18 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.0",
+      "Battery Life": "20 hours",
+      "Noise Cancellation": "Active (ANC)",
+      "Weight": "61 g"
+    }
+  },
+  {
+    "id": "1005",
+    "title": "Aurex One7 Wireless Over-Ear Headphones",
+    "brand": "Aurex",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 12199,
+    "mrp": 17199,
+    "rating": 4.9,
+    "ratingsCount": 22055,
+    "inStock": true,
+    "seller": "UrbanCart",
+    "highlights": [
+      "Headphone by Aurex",
+      "6 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.4",
+      "Battery Life": "34 hours",
+      "Noise Cancellation": "Hybrid ANC",
+      "Weight": "108 g"
+    }
+  },
+  {
+    "id": "1006",
+    "title": "Voltix X7 Wireless Over-Ear Headphones",
+    "brand": "Voltix",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 1099,
+    "mrp": 1399,
+    "rating": 4.2,
+    "ratingsCount": 12231,
+    "inStock": true,
+    "seller": "RetailHub",
+    "highlights": [
+      "Headphone by Voltix",
+      "21 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.0",
+      "Battery Life": "54 hours",
+      "Noise Cancellation": "Hybrid ANC",
+      "Weight": "54 g"
+    }
+  },
+  {
+    "id": "1007",
+    "title": "Voltix X9 Neckband Earphones",
+    "brand": "Voltix",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 11799,
+    "mrp": 18699,
+    "rating": 3.8,
+    "ratingsCount": 956,
+    "inStock": false,
+    "seller": "PrimeTraders",
+    "highlights": [
+      "Headphone by Voltix",
+      "17 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.4",
+      "Battery Life": "20 hours",
+      "Noise Cancellation": "Hybrid ANC",
+      "Weight": "220 g"
+    }
+  },
+  {
+    "id": "1008",
+    "title": "Nimbus X3 Neckband Earphones",
+    "brand": "Nimbus",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 7699,
+    "mrp": 10799,
+    "rating": 3.2,
+    "ratingsCount": 20039,
+    "inStock": false,
+    "seller": "PrimeTraders",
+    "highlights": [
+      "Headphone by Nimbus",
+      "14 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.3",
+      "Battery Life": "46 hours",
+      "Noise Cancellation": "Active (ANC)",
+      "Weight": "85 g"
+    }
+  },
+  {
+    "id": "1009",
+    "title": "Sonora X3 Wireless Over-Ear Headphones",
+    "brand": "Sonora",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 10699,
+    "mrp": 14299,
+    "rating": 4.9,
+    "ratingsCount": 42653,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Headphone by Sonora",
+      "15 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.0",
+      "Battery Life": "44 hours",
+      "Noise Cancellation": "Active (ANC)",
+      "Weight": "207 g"
+    }
+  },
+  {
+    "id": "1010",
+    "title": "Nimbus Neo6 True Wireless Earbuds",
+    "brand": "Nimbus",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 11199,
+    "mrp": 12699,
+    "rating": 4.7,
+    "ratingsCount": 8338,
+    "inStock": false,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Headphone by Nimbus",
+      "23 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.0",
+      "Battery Life": "55 hours",
+      "Noise Cancellation": "Active (ANC)",
+      "Weight": "272 g"
+    }
+  },
+  {
+    "id": "1011",
+    "title": "Nimbus Air7 Noise Cancelling Headphones",
+    "brand": "Nimbus",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 799,
+    "mrp": 1099,
+    "rating": 3.3,
+    "ratingsCount": 39608,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Headphone by Nimbus",
+      "20 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.0",
+      "Battery Life": "21 hours",
+      "Noise Cancellation": "Passive",
+      "Weight": "225 g"
+    }
+  },
+  {
+    "id": "1012",
+    "title": "Lumora Air8 Wireless Over-Ear Headphones",
+    "brand": "Lumora",
+    "category": "headphones",
+    "categoryLabel": "Headphones",
+    "price": 7399,
+    "mrp": 11399,
+    "rating": 3.1,
+    "ratingsCount": 38060,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Headphone by Lumora",
+      "12 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Connectivity": "Bluetooth 5.4",
+      "Battery Life": "22 hours",
+      "Noise Cancellation": "Hybrid ANC",
+      "Weight": "132 g"
+    }
+  },
+  {
+    "id": "1013",
+    "title": "Lumora Air4 Ultra 5G",
+    "brand": "Lumora",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 64299,
+    "mrp": 160699,
+    "rating": 4.7,
+    "ratingsCount": 9785,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Smartphone by Lumora",
+      "11 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Display": "6.67 inch AMOLED",
+      "RAM": "6 GB",
+      "Storage": "256 GB",
+      "Battery": "4431 mAh"
+    }
+  },
+  {
+    "id": "1014",
+    "title": "Trailo X5 5G Smartphone",
+    "brand": "Trailo",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 86299,
+    "mrp": 143799,
+    "rating": 3.2,
+    "ratingsCount": 22199,
+    "inStock": true,
+    "seller": "PrimeTraders",
+    "highlights": [
+      "Smartphone by Trailo",
+      "13 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Display": "6.5 inch AMOLED",
+      "RAM": "6 GB",
+      "Storage": "64 GB",
+      "Battery": "5081 mAh"
+    }
+  },
+  {
+    "id": "1015",
+    "title": "Zenvo Air5 Lite 4G Smartphone",
+    "brand": "Zenvo",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 71699,
+    "mrp": 76299,
+    "rating": 4.5,
+    "ratingsCount": 45391,
+    "inStock": true,
+    "seller": "TechNest",
+    "highlights": [
+      "Smartphone by Zenvo",
+      "23 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Display": "6.5 inch AMOLED",
+      "RAM": "4 GB",
+      "Storage": "512 GB",
+      "Battery": "4012 mAh"
+    }
+  },
+  {
+    "id": "1016",
+    "title": "Nimbus Pro4 5G Smartphone",
+    "brand": "Nimbus",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 32699,
+    "mrp": 40899,
+    "rating": 3.2,
+    "ratingsCount": 2925,
+    "inStock": true,
+    "seller": "PrimeTraders",
+    "highlights": [
+      "Smartphone by Nimbus",
+      "14 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Display": "6.5 inch AMOLED",
+      "RAM": "12 GB",
+      "Storage": "512 GB",
+      "Battery": "4891 mAh"
+    }
+  },
+  {
+    "id": "1017",
+    "title": "Kestrel Air4 5G Smartphone",
+    "brand": "Kestrel",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 24999,
+    "mrp": 27499,
+    "rating": 4.5,
+    "ratingsCount": 16285,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Smartphone by Kestrel",
+      "13 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Display": "6.67 inch AMOLED",
+      "RAM": "4 GB",
+      "Storage": "64 GB",
+      "Battery": "5384 mAh"
+    }
+  },
+  {
+    "id": "1018",
+    "title": "Kestrel Neo2 Lite 4G Smartphone",
+    "brand": "Kestrel",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 65799,
+    "mrp": 128999,
+    "rating": 3.4,
+    "ratingsCount": 1408,
+    "inStock": false,
+    "seller": "UrbanCart",
+    "highlights": [
+      "Smartphone by Kestrel",
+      "11 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Display": "6.78 inch AMOLED",
+      "RAM": "4 GB",
+      "Storage": "512 GB",
+      "Battery": "4916 mAh"
+    }
+  },
+  {
+    "id": "1019",
+    "title": "Kestrel X5 Pro Max 5G",
+    "brand": "Kestrel",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 85599,
+    "mrp": 100699,
+    "rating": 4.3,
+    "ratingsCount": 46594,
+    "inStock": true,
+    "seller": "RetailHub",
+    "highlights": [
+      "Smartphone by Kestrel",
+      "17 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Display": "6.67 inch AMOLED",
+      "RAM": "8 GB",
+      "Storage": "128 GB",
+      "Battery": "4139 mAh"
+    }
+  },
+  {
+    "id": "1020",
+    "title": "Trailo Neo5 Lite 4G Smartphone",
+    "brand": "Trailo",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 22799,
+    "mrp": 26499,
+    "rating": 3.8,
+    "ratingsCount": 14644,
+    "inStock": true,
+    "seller": "TechNest",
+    "highlights": [
+      "Smartphone by Trailo",
+      "13 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Display": "6.5 inch AMOLED",
+      "RAM": "8 GB",
+      "Storage": "128 GB",
+      "Battery": "4927 mAh"
+    }
+  },
+  {
+    "id": "1021",
+    "title": "Trailo Neo7 Pro Max 5G",
+    "brand": "Trailo",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 13299,
+    "mrp": 15999,
+    "rating": 3.4,
+    "ratingsCount": 38791,
+    "inStock": true,
+    "seller": "UrbanCart",
+    "highlights": [
+      "Smartphone by Trailo",
+      "11 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Display": "6.78 inch AMOLED",
+      "RAM": "6 GB",
+      "Storage": "256 GB",
+      "Battery": "4907 mAh"
+    }
+  },
+  {
+    "id": "1022",
+    "title": "Nimbus Max8 Ultra 5G",
+    "brand": "Nimbus",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 63899,
+    "mrp": 130399,
+    "rating": 4.1,
+    "ratingsCount": 46648,
+    "inStock": true,
+    "seller": "TechNest",
+    "highlights": [
+      "Smartphone by Nimbus",
+      "17 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Display": "6.1 inch AMOLED",
+      "RAM": "4 GB",
+      "Storage": "512 GB",
+      "Battery": "4483 mAh"
+    }
+  },
+  {
+    "id": "1023",
+    "title": "Aurex Air7 5G Smartphone",
+    "brand": "Aurex",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 39199,
+    "mrp": 48399,
+    "rating": 3.3,
+    "ratingsCount": 10697,
+    "inStock": true,
+    "seller": "PrimeTraders",
+    "highlights": [
+      "Smartphone by Aurex",
+      "7 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Display": "6.5 inch AMOLED",
+      "RAM": "8 GB",
+      "Storage": "64 GB",
+      "Battery": "4260 mAh"
+    }
+  },
+  {
+    "id": "1024",
+    "title": "Voltix X8 Lite 4G Smartphone",
+    "brand": "Voltix",
+    "category": "smartphones",
+    "categoryLabel": "Smartphones",
+    "price": 34999,
+    "mrp": 52199,
+    "rating": 3.8,
+    "ratingsCount": 17000,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Smartphone by Voltix",
+      "11 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Display": "6.67 inch AMOLED",
+      "RAM": "12 GB",
+      "Storage": "256 GB",
+      "Battery": "5354 mAh"
+    }
+  },
+  {
+    "id": "1025",
+    "title": "Lumora Air8 Business Ultrabook",
+    "brand": "Lumora",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 148099,
+    "mrp": 174199,
+    "rating": 3.4,
+    "ratingsCount": 11108,
+    "inStock": true,
+    "seller": "UrbanCart",
+    "highlights": [
+      "Laptop by Lumora",
+      "8 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Processor": "12-core 4.1 GHz",
+      "RAM": "8 GB",
+      "SSD": "256 GB",
+      "Screen Size": "14 inch"
+    }
+  },
+  {
+    "id": "1026",
+    "title": "Trailo Pro6 2-in-1 Convertible",
+    "brand": "Trailo",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 41199,
+    "mrp": 55699,
+    "rating": 3.1,
+    "ratingsCount": 24481,
+    "inStock": false,
+    "seller": "RetailHub",
+    "highlights": [
+      "Laptop by Trailo",
+      "21 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Processor": "12-core 4.1 GHz",
+      "RAM": "32 GB",
+      "SSD": "512 GB",
+      "Screen Size": "16 inch"
+    }
+  },
+  {
+    "id": "1027",
+    "title": "Lumora Max1 Thin & Light Laptop",
+    "brand": "Lumora",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 119199,
+    "mrp": 224899,
+    "rating": 4.3,
+    "ratingsCount": 30307,
+    "inStock": true,
+    "seller": "UrbanCart",
+    "highlights": [
+      "Laptop by Lumora",
+      "19 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Processor": "12-core 4.1 GHz",
+      "RAM": "16 GB",
+      "SSD": "512 GB",
+      "Screen Size": "14 inch"
+    }
+  },
+  {
+    "id": "1028",
+    "title": "Nimbus Max4 Thin & Light Laptop",
+    "brand": "Nimbus",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 139799,
+    "mrp": 168399,
+    "rating": 4,
+    "ratingsCount": 47116,
+    "inStock": false,
+    "seller": "RetailHub",
+    "highlights": [
+      "Laptop by Nimbus",
+      "23 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Processor": "Hexa-core 2.8 GHz",
+      "RAM": "8 GB",
+      "SSD": "256 GB",
+      "Screen Size": "16 inch"
+    }
+  },
+  {
+    "id": "1029",
+    "title": "Aurex Neo2 Thin & Light Laptop",
+    "brand": "Aurex",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 56599,
+    "mrp": 97599,
+    "rating": 4.8,
+    "ratingsCount": 45482,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Laptop by Aurex",
+      "7 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Processor": "Hexa-core 2.8 GHz",
+      "RAM": "32 GB",
+      "SSD": "512 GB",
+      "Screen Size": "14 inch"
+    }
+  },
+  {
+    "id": "1030",
+    "title": "Kestrel X5 Thin & Light Laptop",
+    "brand": "Kestrel",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 81699,
+    "mrp": 185699,
+    "rating": 3.3,
+    "ratingsCount": 44702,
+    "inStock": true,
+    "seller": "TechNest",
+    "highlights": [
+      "Laptop by Kestrel",
+      "11 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Processor": "12-core 4.1 GHz",
+      "RAM": "16 GB",
+      "SSD": "256 GB",
+      "Screen Size": "15.6 inch"
+    }
+  },
+  {
+    "id": "1031",
+    "title": "Nimbus Air1 Thin & Light Laptop",
+    "brand": "Nimbus",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 41699,
+    "mrp": 88699,
+    "rating": 3.7,
+    "ratingsCount": 17629,
+    "inStock": false,
+    "seller": "TechNest",
+    "highlights": [
+      "Laptop by Nimbus",
+      "19 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Processor": "Hexa-core 2.8 GHz",
+      "RAM": "32 GB",
+      "SSD": "1024 GB",
+      "Screen Size": "16 inch"
+    }
+  },
+  {
+    "id": "1032",
+    "title": "Trailo Pro6 Business Ultrabook",
+    "brand": "Trailo",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 64999,
+    "mrp": 106599,
+    "rating": 4.4,
+    "ratingsCount": 8297,
+    "inStock": true,
+    "seller": "TechNest",
+    "highlights": [
+      "Laptop by Trailo",
+      "17 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Processor": "Octa-core 3.2 GHz",
+      "RAM": "8 GB",
+      "SSD": "256 GB",
+      "Screen Size": "15.6 inch"
+    }
+  },
+  {
+    "id": "1033",
+    "title": "Sonora X1 2-in-1 Convertible",
+    "brand": "Sonora",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 121699,
+    "mrp": 130899,
+    "rating": 3.9,
+    "ratingsCount": 35349,
+    "inStock": true,
+    "seller": "PrimeTraders",
+    "highlights": [
+      "Laptop by Sonora",
+      "22 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Processor": "12-core 4.1 GHz",
+      "RAM": "8 GB",
+      "SSD": "256 GB",
+      "Screen Size": "14 inch"
+    }
+  },
+  {
+    "id": "1034",
+    "title": "Aurex Neo5 Business Ultrabook",
+    "brand": "Aurex",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 39599,
+    "mrp": 87999,
+    "rating": 4.8,
+    "ratingsCount": 18931,
+    "inStock": true,
+    "seller": "RetailHub",
+    "highlights": [
+      "Laptop by Aurex",
+      "21 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Processor": "Octa-core 3.2 GHz",
+      "RAM": "32 GB",
+      "SSD": "256 GB",
+      "Screen Size": "16 inch"
+    }
+  },
+  {
+    "id": "1035",
+    "title": "Aurex Pro1 Gaming Laptop",
+    "brand": "Aurex",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 49699,
+    "mrp": 63699,
+    "rating": 4.3,
+    "ratingsCount": 44666,
+    "inStock": true,
+    "seller": "PrimeTraders",
+    "highlights": [
+      "Laptop by Aurex",
+      "21 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Processor": "Octa-core 3.2 GHz",
+      "RAM": "32 GB",
+      "SSD": "512 GB",
+      "Screen Size": "14 inch"
+    }
+  },
+  {
+    "id": "1036",
+    "title": "Lumora One9 2-in-1 Convertible",
+    "brand": "Lumora",
+    "category": "laptops",
+    "categoryLabel": "Laptops",
+    "price": 77599,
+    "mrp": 158399,
+    "rating": 4,
+    "ratingsCount": 40456,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Laptop by Lumora",
+      "8 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Processor": "Octa-core 3.2 GHz",
+      "RAM": "8 GB",
+      "SSD": "1024 GB",
+      "Screen Size": "16 inch"
+    }
+  },
+  {
+    "id": "1037",
+    "title": "Voltix Air7 AMOLED Smartwatch",
+    "brand": "Voltix",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 12399,
+    "mrp": 16099,
+    "rating": 3.9,
+    "ratingsCount": 42312,
+    "inStock": true,
+    "seller": "RetailHub",
+    "highlights": [
+      "Smartwatche by Voltix",
+      "21 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Display": "1.85 inch",
+      "Battery Life": "13 days",
+      "Water Resistance": "IP67",
+      "GPS": "Built-in"
+    }
+  },
+  {
+    "id": "1038",
+    "title": "Kestrel Max2 Calling Smartwatch",
+    "brand": "Kestrel",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 5899,
+    "mrp": 7699,
+    "rating": 4.5,
+    "ratingsCount": 4721,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Smartwatche by Kestrel",
+      "19 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Display": "1.96 inch",
+      "Battery Life": "5 days",
+      "Water Resistance": "5 ATM",
+      "GPS": "Connected"
+    }
+  },
+  {
+    "id": "1039",
+    "title": "Sonora Air6 Fitness Smartwatch",
+    "brand": "Sonora",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 6899,
+    "mrp": 15299,
+    "rating": 3.9,
+    "ratingsCount": 25548,
+    "inStock": true,
+    "seller": "UrbanCart",
+    "highlights": [
+      "Smartwatche by Sonora",
+      "7 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Display": "1.96 inch",
+      "Battery Life": "13 days",
+      "Water Resistance": "5 ATM",
+      "GPS": "No"
+    }
+  },
+  {
+    "id": "1040",
+    "title": "Zenvo One2 Calling Smartwatch",
+    "brand": "Zenvo",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 26099,
+    "mrp": 38999,
+    "rating": 4.5,
+    "ratingsCount": 21516,
+    "inStock": true,
+    "seller": "PrimeTraders",
+    "highlights": [
+      "Smartwatche by Zenvo",
+      "19 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Display": "1.43 inch",
+      "Battery Life": "10 days",
+      "Water Resistance": "5 ATM",
+      "GPS": "Connected"
+    }
+  },
+  {
+    "id": "1041",
+    "title": "Aurex Max6 Fitness Smartwatch",
+    "brand": "Aurex",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 5299,
+    "mrp": 9599,
+    "rating": 4.1,
+    "ratingsCount": 15742,
+    "inStock": true,
+    "seller": "RetailHub",
+    "highlights": [
+      "Smartwatche by Aurex",
+      "19 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Display": "1.96 inch",
+      "Battery Life": "14 days",
+      "Water Resistance": "IP67",
+      "GPS": "Connected"
+    }
+  },
+  {
+    "id": "1042",
+    "title": "Zenvo Pro4 AMOLED Smartwatch",
+    "brand": "Zenvo",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 15799,
+    "mrp": 18399,
+    "rating": 3.2,
+    "ratingsCount": 42831,
+    "inStock": true,
+    "seller": "TechNest",
+    "highlights": [
+      "Smartwatche by Zenvo",
+      "10 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Display": "1.85 inch",
+      "Battery Life": "8 days",
+      "Water Resistance": "5 ATM",
+      "GPS": "Built-in"
+    }
+  },
+  {
+    "id": "1043",
+    "title": "Sonora Neo3 Rugged Outdoor Watch",
+    "brand": "Sonora",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 13199,
+    "mrp": 28699,
+    "rating": 4.3,
+    "ratingsCount": 30836,
+    "inStock": true,
+    "seller": "UrbanCart",
+    "highlights": [
+      "Smartwatche by Sonora",
+      "9 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Display": "1.43 inch",
+      "Battery Life": "14 days",
+      "Water Resistance": "IP67",
+      "GPS": "Built-in"
+    }
+  },
+  {
+    "id": "1044",
+    "title": "Aurex One5 Fitness Smartwatch",
+    "brand": "Aurex",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 10999,
+    "mrp": 17699,
+    "rating": 4.4,
+    "ratingsCount": 31345,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Smartwatche by Aurex",
+      "14 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Display": "1.85 inch",
+      "Battery Life": "11 days",
+      "Water Resistance": "IP67",
+      "GPS": "Built-in"
+    }
+  },
+  {
+    "id": "1045",
+    "title": "Voltix Air4 Calling Smartwatch",
+    "brand": "Voltix",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 29599,
+    "mrp": 33599,
+    "rating": 5,
+    "ratingsCount": 25271,
+    "inStock": true,
+    "seller": "UrbanCart",
+    "highlights": [
+      "Smartwatche by Voltix",
+      "7 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Display": "1.96 inch",
+      "Battery Life": "8 days",
+      "Water Resistance": "IP67",
+      "GPS": "Connected"
+    }
+  },
+  {
+    "id": "1046",
+    "title": "Zenvo Neo3 Calling Smartwatch",
+    "brand": "Zenvo",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 12499,
+    "mrp": 13299,
+    "rating": 3.9,
+    "ratingsCount": 45795,
+    "inStock": true,
+    "seller": "UrbanCart",
+    "highlights": [
+      "Smartwatche by Zenvo",
+      "10 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Display": "1.85 inch",
+      "Battery Life": "8 days",
+      "Water Resistance": "IP67",
+      "GPS": "Connected"
+    }
+  },
+  {
+    "id": "1047",
+    "title": "Aurex Max6 AMOLED Smartwatch",
+    "brand": "Aurex",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 10699,
+    "mrp": 11999,
+    "rating": 3.4,
+    "ratingsCount": 3378,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Smartwatche by Aurex",
+      "14 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Display": "1.43 inch",
+      "Battery Life": "5 days",
+      "Water Resistance": "5 ATM",
+      "GPS": "Built-in"
+    }
+  },
+  {
+    "id": "1048",
+    "title": "Trailo X4 Rugged Outdoor Watch",
+    "brand": "Trailo",
+    "category": "smartwatches",
+    "categoryLabel": "Smartwatches",
+    "price": 27899,
+    "mrp": 52599,
+    "rating": 4.1,
+    "ratingsCount": 22184,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Smartwatche by Trailo",
+      "13 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Display": "1.96 inch",
+      "Battery Life": "13 days",
+      "Water Resistance": "5 ATM",
+      "GPS": "Connected"
+    }
+  },
+  {
+    "id": "1049",
+    "title": "Trailo One6 Trail Running Shoes",
+    "brand": "Trailo",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 9599,
+    "mrp": 10099,
+    "rating": 3.5,
+    "ratingsCount": 39938,
+    "inStock": true,
+    "seller": "RetailHub",
+    "highlights": [
+      "Shoe by Trailo",
+      "23 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Upper Material": "Synthetic Leather",
+      "Sole": "EVA",
+      "Closure": "Lace-up",
+      "Weight": "274 g"
+    }
+  },
+  {
+    "id": "1050",
+    "title": "Lumora Air7 Casual Sneakers",
+    "brand": "Lumora",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 5799,
+    "mrp": 6199,
+    "rating": 3.2,
+    "ratingsCount": 28715,
+    "inStock": true,
+    "seller": "RetailHub",
+    "highlights": [
+      "Shoe by Lumora",
+      "6 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Upper Material": "Mesh",
+      "Sole": "Phylon",
+      "Closure": "Lace-up",
+      "Weight": "358 g"
+    }
+  },
+  {
+    "id": "1051",
+    "title": "Lumora One7 Casual Sneakers",
+    "brand": "Lumora",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 5899,
+    "mrp": 7799,
+    "rating": 4.3,
+    "ratingsCount": 45094,
+    "inStock": false,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Shoe by Lumora",
+      "20 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Upper Material": "Synthetic Leather",
+      "Sole": "Phylon",
+      "Closure": "Slip-on",
+      "Weight": "344 g"
+    }
+  },
+  {
+    "id": "1052",
+    "title": "Nimbus Air8 Trail Running Shoes",
+    "brand": "Nimbus",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 9499,
+    "mrp": 9999,
+    "rating": 4.7,
+    "ratingsCount": 36890,
+    "inStock": true,
+    "seller": "RetailHub",
+    "highlights": [
+      "Shoe by Nimbus",
+      "13 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Upper Material": "Synthetic Leather",
+      "Sole": "Phylon",
+      "Closure": "Slip-on",
+      "Weight": "249 g"
+    }
+  },
+  {
+    "id": "1053",
+    "title": "Kestrel Max1 Casual Sneakers",
+    "brand": "Kestrel",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 4699,
+    "mrp": 6699,
+    "rating": 4.6,
+    "ratingsCount": 24241,
+    "inStock": true,
+    "seller": "TechNest",
+    "highlights": [
+      "Shoe by Kestrel",
+      "11 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Upper Material": "Knit",
+      "Sole": "Phylon",
+      "Closure": "Lace-up",
+      "Weight": "333 g"
+    }
+  },
+  {
+    "id": "1054",
+    "title": "Lumora Neo4 Casual Sneakers",
+    "brand": "Lumora",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 1199,
+    "mrp": 2199,
+    "rating": 3.4,
+    "ratingsCount": 30467,
+    "inStock": true,
+    "seller": "UrbanCart",
+    "highlights": [
+      "Shoe by Lumora",
+      "21 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Upper Material": "Mesh",
+      "Sole": "EVA",
+      "Closure": "Slip-on",
+      "Weight": "232 g"
+    }
+  },
+  {
+    "id": "1055",
+    "title": "Lumora Max3 Walking Shoes",
+    "brand": "Lumora",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 9999,
+    "mrp": 11599,
+    "rating": 3.5,
+    "ratingsCount": 27032,
+    "inStock": true,
+    "seller": "TechNest",
+    "highlights": [
+      "Shoe by Lumora",
+      "7 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Upper Material": "Mesh",
+      "Sole": "EVA",
+      "Closure": "Slip-on",
+      "Weight": "277 g"
+    }
+  },
+  {
+    "id": "1056",
+    "title": "Voltix Max8 Running Shoes",
+    "brand": "Voltix",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 1699,
+    "mrp": 2699,
+    "rating": 4.6,
+    "ratingsCount": 13213,
+    "inStock": true,
+    "seller": "PrimeTraders",
+    "highlights": [
+      "Shoe by Voltix",
+      "17 months warranty",
+      "Free delivery"
+    ],
+    "specs": {
+      "Upper Material": "Mesh",
+      "Sole": "Rubber",
+      "Closure": "Lace-up",
+      "Weight": "296 g"
+    }
+  },
+  {
+    "id": "1057",
+    "title": "Aurex Pro5 Walking Shoes",
+    "brand": "Aurex",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 9899,
+    "mrp": 17099,
+    "rating": 3.9,
+    "ratingsCount": 33295,
+    "inStock": true,
+    "seller": "UrbanCart",
+    "highlights": [
+      "Shoe by Aurex",
+      "21 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Upper Material": "Mesh",
+      "Sole": "Rubber",
+      "Closure": "Slip-on",
+      "Weight": "322 g"
+    }
+  },
+  {
+    "id": "1058",
+    "title": "Kestrel Neo5 Walking Shoes",
+    "brand": "Kestrel",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 7399,
+    "mrp": 10599,
+    "rating": 4.8,
+    "ratingsCount": 3162,
+    "inStock": true,
+    "seller": "PrimeTraders",
+    "highlights": [
+      "Shoe by Kestrel",
+      "11 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Upper Material": "Mesh",
+      "Sole": "Phylon",
+      "Closure": "Lace-up",
+      "Weight": "299 g"
+    }
+  },
+  {
+    "id": "1059",
+    "title": "Zenvo Neo6 Casual Sneakers",
+    "brand": "Zenvo",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 5799,
+    "mrp": 8099,
+    "rating": 5,
+    "ratingsCount": 20014,
+    "inStock": true,
+    "seller": "GadgetGalaxy",
+    "highlights": [
+      "Shoe by Zenvo",
+      "21 months warranty",
+      "Cash on delivery available"
+    ],
+    "specs": {
+      "Upper Material": "Synthetic Leather",
+      "Sole": "Rubber",
+      "Closure": "Lace-up",
+      "Weight": "359 g"
+    }
+  },
+  {
+    "id": "1060",
+    "title": "Aurex Pro7 Running Shoes",
+    "brand": "Aurex",
+    "category": "shoes",
+    "categoryLabel": "Shoes",
+    "price": 9299,
+    "mrp": 11099,
+    "rating": 4.8,
+    "ratingsCount": 40177,
+    "inStock": true,
+    "seller": "TechNest",
+    "highlights": [
+      "Shoe by Aurex",
+      "8 months warranty",
+      "7-day replacement"
+    ],
+    "specs": {
+      "Upper Material": "Synthetic Leather",
+      "Sole": "EVA",
+      "Closure": "Slip-on",
+      "Weight": "266 g"
+    }
+  }
+]
