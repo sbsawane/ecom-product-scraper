@@ -1,6 +1,6 @@
 # Test runner image. The official Playwright image ships Chromium, Firefox and
 # WebKit plus every OS dependency, pinned to the same version as package.json.
-FROM mcr.microsoft.com/playwright:v1.65.1-noble
+FROM mcr.microsoft.com/playwright:v1.65.2-noble
 
 WORKDIR /e2e
 ENV CI=true
